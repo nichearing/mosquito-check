@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>耳年齢チェック</title>
+
+<style>
+body{
+  margin:0;
+}
+
+.container{
+  position:relative;
+  display:inline-block;
+}
+
+#play8000{
+  position:absolute;
+  left:1557px;
+  top:416px;
+  width:430px;
+  height:75px;
+  opacity:0;
+  background:transparent;
+  cursor:pointer;
+}
+
+#play10000{
+  position:absolute;
+  left:1557px;
+  top:540px;
+  width:430px;
+  height:75px;
+   opacity:0;
+  background:transparent;
+}
+#play12000{
+  position:absolute;
+  left:1557px;
+  top:665px;
+  width:430px;
+  height:75px;
+    opacity:0;
+  background:transparent;
+
+}
+
+#play14000{
+  position:absolute;
+  left:1557px;
+  top:795px;
+  width:430px;
+  height:75px;
+  opacity:0;
+  background:transparent;
+
+}
+
+#play15000{
+  position:absolute;
+  left:1557px;
+  top:920px;
+  width:430px;
+  height:75px;
+ opacity:0;
+  background:transparent;
+
+}
+
+#play16000{
+  position:absolute;
+  left:1557px;
+  top:1045px;
+  width:430px;
+  height:75px;
+  opacity:0;
+  background:transparent;
+
+}
+
+#play17000{
+  position:absolute;
+  left:1557px;
+  top:1175px;
+  width:430px;
+  height:75px;
+ opacity:0;
+  background:transparent;
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="background.png">
+
+<button id="play8000"></button>
+<button id="play10000"></button>
+<button id="play12000"></button>
+<button id="play14000"></button>
+<button id="play15000"></button>
+<button id="play16000"></button>
+<button id="play17000"></button>
+
+</div>
+
+
+<script>
+
+let currentAudio = null;
+
+function playSound(file){
+
+  if(currentAudio){
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+  }
+
+  currentAudio = new Audio(file);
+  currentAudio.play();
+
+}
+
+document.getElementById("play8000").onclick=function(){
+  playSound("8000.mp3");
+};
+
+document.getElementById("play10000").onclick=function(){
+  playSound("10000.mp3");
+};
+
+document.getElementById("play12000").onclick=function(){
+  playSound("12000.mp3");
+};
+
+document.getElementById("play14000").onclick=function(){
+  playSound("14000.mp3");
+};
+
+document.getElementById("play15000").onclick=function(){
+  playSound("15000.mp3");
+};
+
+document.getElementById("play16000").onclick=function(){
+  playSound("16000.mp3");
+};
+
+document.getElementById("play17000").onclick=function(){
+  playSound("17000.mp3");
+};
+
+</script>
+
+</body>
+</html>
